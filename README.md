@@ -49,6 +49,7 @@ Started my career wanting to make healthcare better. Fell in love with technolog
     <td align="center" width="60"><a href="https://www.mysql.com" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=100&id=hYoELNwniGhi&format=png&color=000000" alt="MySQL" width="40" height="40"/></a></td>
     <td align="center" width="60"><a href="https://www.jetbrains.com/datagrip/" target="_blank" rel="noreferrer"><img src="https://iconape.com/wp-content/png_logo_vector/datagrip-logo.png" alt="DataGrip" width="40" height="40"/></a></td>
     <td align="center" width="60"><a href="https://dbeaver.io" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=512&id=kjaF4LlvyR6g&format=png" alt="dbeaver" width="40" height="40"/></a></td>
+    <td align="center" width="60"><a href="https://www.braintrust.dev" target="_blank" rel="noreferrer"><img src="https://cdn.brandfetch.io/id0afFmtz8/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B" alt="Braintrust" width="40" height="40"/></a></td>
   </tr>
   <tr>
     <td align="center" width="60"><a href="https://www.braintrust.dev" target="_blank" rel="noreferrer"><img src="https://cdn.brandfetch.io/id0afFmtz8/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B" alt="Braintrust" width="40" height="40"/></a></td>
@@ -61,9 +62,7 @@ Started my career wanting to make healthcare better. Fell in love with technolog
     <td align="center" width="60"><a href="https://developers.google.com/gmail/api/guides" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=512&id=nQ4dZIRCI0nW&format=png" alt="gmail api" width="40" height="40"/></a></td>
     <td align="center" width="60"><a href="https://www.reddit.com/dev/api/" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=100&id=kshUdu5u4FCX&format=png" alt="reddit api" width="40" height="40"/></a></td>
     <td align="center" width="60"><a href="https://balsamiq.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/balsamiq/balsamiq-icon.svg" alt="balsamiq" width="40" height="40"/></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="60"><a href="https://carrd.co" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=512&id=CmpAj9aRC5Q7&format=png" alt="carrd" width="40" height="40"/></a></td>
+       <td align="center" width="60"><a href="https://carrd.co" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=512&id=CmpAj9aRC5Q7&format=png" alt="carrd" width="40" height="40"/></a></td>
     <td align="center" width="60"><a href="https://gumroad.com" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=100&id=oTKahezbYRBV&format=png&color=000000" alt="gumroad" width="40" height="40"/></a></td>
   </tr>
 </table>
