@@ -35,9 +35,9 @@ Started my career wanting to make healthcare better. Fell in love with technolog
     <td align="center" width="60"><a href="https://html.spec.whatwg.org/multipage/" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=100&id=12239&format=png&color=000000" alt="html" width="40" height="40"/></a></td>
     <td align="center" width="60"><a href="https://www.w3.org/Style/CSS/" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=100&id=38986&format=png&color=000000" alt="css" width="40" height="40"/></a></td>
     <td align="center" width="60"><a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=100&id=PndQWK6M1Hjo&format=png&color=000000" alt="Bootstrap CSS" width="40" height="40"/></a></td>
+       <td align="center" width="60"><a href="https://tailwindcss.com" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=100&id=x7XMNGh2vdqA&format=png&color=000000" alt="Tailwind CSS" width="40" height="40"/></a></td>
   </tr>
   <tr>
-    <td align="center" width="60"><a href="https://tailwindcss.com" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=100&id=x7XMNGh2vdqA&format=png&color=000000" alt="Tailwind CSS" width="40" height="40"/></a></td>
     <td align="center" width="60"><a href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noreferrer"><img src="https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fassets.stickpng.com%2Fimages%2F58481537cef1014c0b5e4968.png&f=1&nofb=1&ipt=c99bd77897a667f01ab2b6e1bec28993c37ef4e0a768726c2fa95b046de74f64&ipo=images" alt="pycharm" width="40" height="40"/></a></td>
     <td align="center" width="60"><a href="https://claude.com/product/claude-code" target="_blank" rel="noreferrer"><img src="https://miro.medium.com/v2/resize:fit:1358/1*WYiURPWEwdfnY3i1MeCeSQ.jpeg" alt="Claude Code" width="40" height="40"/></a></td>
     <td align="center" width="60"><a href="https://cursor.com" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/?size=100&id=DiGZkjCzyZXn&format=png&color=000000" alt="Cursor" width="40" height="40"/></a></td>
